@@ -1,0 +1,8 @@
+id: 02f80b65-44af-4dfe-a0d6-8a32f7ac1469
+name: "Certification Path"
+description: "The underlying source of the FedRAMP Certification, either from a federal agency sponsored authorization to operate or directly from FedRAMP itself."
+elementType: definition
+externalId: FRD-CPH
+aliases:
+  - "Certification Path"
+  - "Certification Paths"

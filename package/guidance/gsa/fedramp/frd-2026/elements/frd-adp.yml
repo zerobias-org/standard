@@ -1,0 +1,9 @@
+id: 92d278e1-b372-4b58-a990-7180d1cfbb10
+name: "Adaptive Change"
+description: "A type of significant change that does not routinely recur and does not introduce substantive potential security risks that need to be assessed in depth."
+elementType: definition
+externalId: FRD-ADP
+aliases:
+  - "adaptive"
+  - "adaptive change"
+  - "adaptive changes"

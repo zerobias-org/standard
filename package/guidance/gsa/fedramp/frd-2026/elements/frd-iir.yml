@@ -1,0 +1,10 @@
+id: bb638eaa-5a98-4c9b-8cbe-3f02df4298f7
+name: "Initial Incident Report (IIR)"
+description: "The initial report on an incident, supplied by FedRAMP Certified providers to FedRAMP and agency customers."
+elementType: definition
+externalId: FRD-IIR
+aliases:
+  - "initial incident report"
+  - "initial incident reports"
+  - "IIR"
+  - "IIRs"

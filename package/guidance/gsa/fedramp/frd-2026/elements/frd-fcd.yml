@@ -1,0 +1,7 @@
+id: 8c9cb839-77fd-4606-b6cb-6990bf8ecf94
+name: "Federal Customer Data"
+description: "All electronic information, content, and materials that an agency or its authorized users upload, store, or otherwise supply to a cloud service for processing or storage."
+elementType: definition
+externalId: FRD-FCD
+aliases:
+  - "federal customer data"

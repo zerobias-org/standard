@@ -1,0 +1,9 @@
+id: 8c055924-881c-40dc-971c-94562889e417
+name: "FedRAMP Security Inbox"
+description: "An email address that follows the FedRAMP Security Inbox rules."
+elementType: definition
+externalId: FRD-FSI
+aliases:
+  - "security inbox"
+  - "security inboxes"
+  - "FSI"

@@ -1,0 +1,8 @@
+id: c0d5faef-422f-41f8-9a6c-05c7e6a6b976
+name: "Quarterly Review"
+description: "A regular synchronous meeting hosted by a FedRAMP Certified cloud service provider for agency customers, following FedRAMP Collaborative Continuous Monitoring rules."
+elementType: definition
+externalId: FRD-QTR
+aliases:
+  - "quarterly review"
+  - "quarterly reviews"

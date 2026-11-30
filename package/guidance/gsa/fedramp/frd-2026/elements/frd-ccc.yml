@@ -1,0 +1,8 @@
+id: c0f88190-02fe-42a9-8cc5-7210e17d86ed
+name: "Certification Class Change"
+description: "A type of significant change that is likely to change the FedRAMP Certification class for the entire cloud service offering (e.g. from Class B to Class C or from Class D to Class C)."
+elementType: definition
+externalId: FRD-CCC
+aliases:
+  - "certification class change"
+  - "certification class changes"

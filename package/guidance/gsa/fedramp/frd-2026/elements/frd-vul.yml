@@ -1,0 +1,8 @@
+id: 5c0bb1d0-d015-4a23-b4fc-105378c61f01
+name: "Vulnerability"
+description: "Any attribute of hardware, software, process, or procedure that could enable defeat of security controls (6 U.S.C. 650(25)), incl. misconfigurations and weak credentials."
+elementType: definition
+externalId: FRD-VUL
+aliases:
+  - "vulnerability"
+  - "vulnerabilities"

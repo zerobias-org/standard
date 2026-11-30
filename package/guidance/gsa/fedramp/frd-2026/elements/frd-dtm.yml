@@ -1,0 +1,7 @@
+id: 7825a0c2-5790-4f81-a16d-7e60315f70eb
+name: "Deterministic Telemetry"
+description: "Verifiable data collected directly from an authoritative source that factually and reproducibly observes a system's state, configuration, or behavior."
+elementType: definition
+externalId: FRD-DTM
+aliases:
+  - "deterministic telemetry"
