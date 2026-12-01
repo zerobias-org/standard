@@ -1,0 +1,8 @@
+id: eadc0f1d-b33f-4325-9785-9c99f0866957
+name: "Initial FedRAMP Assessment"
+description: "The first full assessment of a cloud service offering obtaining FedRAMP Certification, coordinated by the provider with all necessary assessors, that results in a FedRAMP Certification."
+elementType: definition
+externalId: FRD-IFA
+aliases:
+  - "initial FedRAMP assessment"
+  - "IFRA"

@@ -1,0 +1,8 @@
+id: f4e740eb-d821-44b3-9fbe-42c0dffbadd1
+name: "Artifacts"
+description: "Security-related materials supplying information or evidence of activities for obtaining and maintaining a FedRAMP Certification; part of the Certification Package."
+elementType: definition
+externalId: FRD-ART
+aliases:
+  - "artifact"
+  - "artifacts"

@@ -1,0 +1,12 @@
+id: 25f7ca37-7336-46c8-82c8-c281f4ef564e
+name: "Likely Exploitable Vulnerability (LEV)"
+description: "A vulnerability not fully mitigated that a likely threat actor can reach and would likely exploit to cause an adverse impact within the cloud service offering."
+elementType: definition
+externalId: FRD-LEV
+aliases:
+  - "likely exploitable vulnerability"
+  - "likely exploitable vulnerabilities"
+  - "LEV"
+  - "LEVs"
+  - "NLEV"
+  - "NLEVs"

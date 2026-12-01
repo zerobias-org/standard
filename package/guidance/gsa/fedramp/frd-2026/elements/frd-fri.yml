@@ -1,0 +1,8 @@
+id: abd05e4c-032a-479d-91ed-8f30949350d3
+name: "FedRAMP Reportable Incident"
+description: "An incident that affects the confidentiality or integrity of federal customer data or is likely to affect the confidentiality or integrity of federal customer data."
+elementType: definition
+externalId: FRD-FRI
+aliases:
+  - "FedRAMP Reportable Incident"
+  - "FedRAMP Reportable Incidents"

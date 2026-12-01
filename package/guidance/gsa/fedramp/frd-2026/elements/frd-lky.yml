@@ -1,0 +1,8 @@
+id: 6652266d-a7d2-43fb-9019-21370bac734c
+name: "Likely"
+description: "A reasonable degree of probability based on context."
+elementType: definition
+externalId: FRD-LKY
+aliases:
+  - "likely"
+  - "likelihood"

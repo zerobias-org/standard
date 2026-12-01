@@ -1,0 +1,11 @@
+id: c6db6134-1d3e-4e84-9269-42bfa53a13a9
+name: "Vulnerability Detection"
+description: "The systematic process of discovering and identifying security vulnerabilities in information resources through scanning, threat intelligence, disclosure, and other means."
+elementType: definition
+externalId: FRD-VLD
+aliases:
+  - "vulnerability detection"
+  - "detect vulnerabilities"
+  - "detect"
+  - "detection"
+  - "detected"

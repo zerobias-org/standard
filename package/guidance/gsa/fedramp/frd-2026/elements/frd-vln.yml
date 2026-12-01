@@ -1,0 +1,9 @@
+id: 9c729966-2f84-4456-9bcb-4a286a82c7fa
+name: "Validation"
+description: "Confirmation through objective evidence that security capabilities and certification data suit their intended FedRAMP use and support expected security outcomes."
+elementType: definition
+externalId: FRD-VLN
+aliases:
+  - "validation"
+  - "validate"
+  - "validated"

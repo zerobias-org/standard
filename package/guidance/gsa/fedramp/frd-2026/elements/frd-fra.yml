@@ -1,0 +1,8 @@
+id: a15c446e-783c-4aa9-a021-cc18584938fa
+name: "FedRAMP Recognized"
+description: "The status of independent assessment services recognized by FedRAMP to assess cloud service offerings on its behalf."
+elementType: definition
+externalId: FRD-FRA
+aliases:
+  - "FedRAMP Recognized"
+  - "FedRAMP Recognition"

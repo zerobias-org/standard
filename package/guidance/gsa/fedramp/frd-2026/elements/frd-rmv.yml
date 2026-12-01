@@ -1,0 +1,9 @@
+id: ed4853d4-a65b-4052-afb7-b48042e52ee8
+name: "Remediated Vulnerability"
+description: "A vulnerability that has been neutralized or eliminated and is no longer detected."
+elementType: definition
+externalId: FRD-RMV
+aliases:
+  - "remediated vulnerability"
+  - "remediated vulnerabilities"
+  - "remediate vulnerabilities"

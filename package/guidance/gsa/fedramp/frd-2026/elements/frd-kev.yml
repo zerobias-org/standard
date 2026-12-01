@@ -1,0 +1,10 @@
+id: 10829082-cb5b-4995-99b1-af5e42773693
+name: "Known Exploited Vulnerability (KEV)"
+description: "Has the meaning given in CISA Binding Operational Directive 26-04, which is any vulnerability identified in CISA's Known Exploited Vulnerabilities catalog."
+elementType: definition
+externalId: FRD-KEV
+aliases:
+  - "known exploited vulnerability"
+  - "known exploited vulnerabilities"
+  - "KEV"
+  - "KEVs"

@@ -1,0 +1,8 @@
+id: 961450a6-eefd-4a48-9bc7-31829d900a90
+name: "Certification Type"
+description: "The form of assurance that a cloud service offering supplies to federal government customers following FedRAMP Practices, either Rev5 or 20x."
+elementType: definition
+externalId: FRD-CTY
+aliases:
+  - "Certification Type"
+  - "Certification Types"

@@ -1,0 +1,8 @@
+id: 84458b01-fbaf-477d-987e-9d77b61307ca
+name: "Advisor"
+description: "An entity that helps a provider understand, prepare for, or maintain FedRAMP Certification without replacing the provider's responsibility or the assessor's independence."
+elementType: definition
+externalId: FRD-ADV
+aliases:
+  - "advisor"
+  - "advisors"

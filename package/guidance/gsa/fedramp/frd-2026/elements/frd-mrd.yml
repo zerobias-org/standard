@@ -1,0 +1,7 @@
+id: e5ff8e6a-eaea-4017-83d2-5492ce5954de
+name: "Machine-Readable"
+description: "Data in a format a computer can easily process without human intervention while losing no semantic meaning (44 U.S.C. 3502(18))."
+elementType: definition
+externalId: FRD-MRD
+aliases:
+  - "machine-readable"

@@ -1,0 +1,8 @@
+id: 33afc7d0-67b3-4be8-b5f1-55d5b4bb3a17
+name: "Ongoing Certification"
+description: "The continued FedRAMP Certification of a cloud service offering based on the applicable FedRAMP Practices."
+elementType: definition
+externalId: FRD-ONC
+aliases:
+  - "ongoing certification"
+  - "ongoing certifications"

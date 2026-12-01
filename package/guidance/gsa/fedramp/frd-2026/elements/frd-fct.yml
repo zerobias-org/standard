@@ -1,0 +1,12 @@
+id: f23b2ae5-4a98-4fa9-8ae9-ba1687dc5cb3
+name: "FedRAMP Certified"
+description: "The status of a cloud service offering that has received FedRAMP Certification and meets the legal requirement to be FedRAMP authorized."
+elementType: definition
+externalId: FRD-FCT
+aliases:
+  - "FedRAMP Certified"
+  - "FedRAMP certified"
+  - "certified"
+  - "FedRAMP authorized"
+  - "FedRAMP Authorized"
+  - "authorized"
