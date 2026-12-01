@@ -1,0 +1,7 @@
+id: 32d87e59-bb36-4be5-a907-3a4868991285
+name: "All Necessary Parties"
+description: "All entities whose interests are affected directly by activity related to a specific cloud service offering in the context of FedRAMP Certifications."
+elementType: definition
+externalId: FRD-ANP
+aliases:
+  - "all necessary parties"

@@ -1,0 +1,8 @@
+id: 8bc23cb0-6c8a-46d5-85b3-3da0d69b0690
+name: "Incident"
+description: "An occurrence that jeopardizes the integrity, confidentiality, or availability of information or a system, or violates law or security policy (44 U.S.C. 3552(b)(2))."
+elementType: definition
+externalId: FRD-INT
+aliases:
+  - "incident"
+  - "incidents"

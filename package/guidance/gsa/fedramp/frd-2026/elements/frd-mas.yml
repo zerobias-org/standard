@@ -1,0 +1,8 @@
+id: a92b9307-098c-49e3-a61a-4f181ffd4f99
+name: "Minimum Assessment Scope"
+description: "The boundary of the assessment and FedRAMP Certification that defines the cloud service offering; anything outside it is a third-party information resource."
+elementType: definition
+externalId: FRD-MAS
+aliases:
+  - "minimum assessment scope"
+  - "MAS"

@@ -1,0 +1,9 @@
+id: 4f7216ef-7ffb-468d-a5ef-a65460759f4e
+name: "Ongoing Certification Report (OCR)"
+description: "A regular report that is supplied by FedRAMP Certified cloud service providers to agency customers, following FedRAMP Collaborative Continuous Monitoring rules."
+elementType: definition
+externalId: FRD-OCR
+aliases:
+  - "ongoing certification report"
+  - "OCR"
+  - "OCRs"

@@ -1,0 +1,8 @@
+id: e78d4c79-e82d-4a1d-a776-b0293808fab6
+name: "Debilitating Customer Effect"
+description: "An unwanted customer effect that interrupts use of the cloud service for most users or compromises the integrity or confidentiality of most federal customer data."
+elementType: definition
+externalId: FRD-DCE
+aliases:
+  - "debilitating customer effect"
+  - "debilitating customer effects"

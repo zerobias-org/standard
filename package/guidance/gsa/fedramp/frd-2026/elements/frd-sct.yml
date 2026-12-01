@@ -1,0 +1,10 @@
+id: 3d085273-2f64-432d-8c32-1ce6726be6ed
+name: "Security Category"
+description: "The characterization of information or a system by the potential impact of a loss of confidentiality, integrity, or availability (FIPS 199): Low, Moderate, or High."
+elementType: definition
+externalId: FRD-SCT
+aliases:
+  - "security category"
+  - "security categories"
+  - "impact level"
+  - "impact levels"

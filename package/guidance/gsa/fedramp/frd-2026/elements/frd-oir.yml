@@ -1,0 +1,10 @@
+id: 7fedc99e-bf33-4d8f-91a2-2383b25e58c6
+name: "Ongoing Incident Report (OIR)"
+description: "A recurring report on an ongoing incident, supplied by FedRAMP Certified providers to FedRAMP and agency customers."
+elementType: definition
+externalId: FRD-OIR
+aliases:
+  - "ongoing incident report"
+  - "ongoing incident reports"
+  - "OIR"
+  - "OIRs"

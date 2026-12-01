@@ -1,0 +1,11 @@
+id: 1d367023-9860-4e18-aa81-e5c8d11fd946
+name: "Vulnerability Response"
+description: "The systematic process of tracking, evaluating, mitigating, monitoring, remediating, assessing exploitation, reporting, and otherwise managing detected vulnerabilities."
+elementType: definition
+externalId: FRD-VLR
+aliases:
+  - "vulnerability response"
+  - "respond to vulnerabilities"
+  - "respond"
+  - "response"
+  - "responded"

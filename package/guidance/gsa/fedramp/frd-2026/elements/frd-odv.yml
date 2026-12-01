@@ -1,0 +1,8 @@
+id: c6f9d6a0-b7f1-4baa-adb3-843ed304c59c
+name: "Overdue Vulnerability"
+description: "A vulnerability that the provider intends to fully mitigate or remediate but has not or will not do so within the time frames recommended or required by FedRAMP."
+elementType: definition
+externalId: FRD-ODV
+aliases:
+  - "overdue vulnerability"
+  - "overdue vulnerabilities"

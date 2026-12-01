@@ -1,0 +1,8 @@
+id: 9095ce80-886b-4505-b639-9a77c2d42dd5
+name: "Certification Profile"
+description: "The combination of a FedRAMP Certification Type (Rev5 or 20x), FedRAMP Certification Path (Program or Agency), and FedRAMP Certification Class (A, B, C, or D) for a cloud service offering."
+elementType: definition
+externalId: FRD-CPF
+aliases:
+  - "Certification Profile"
+  - "Certification Profiles"

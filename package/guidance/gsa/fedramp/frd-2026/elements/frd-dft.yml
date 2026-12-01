@@ -1,0 +1,9 @@
+id: 0c0d156d-daa7-45cc-8784-e1d2f06ac959
+name: "Drift"
+description: "Changes to information resources that cause deviation from their intended and assessed state, such as configuration, software, privilege, or process changes."
+elementType: definition
+externalId: FRD-DFT
+aliases:
+  - "drift"
+  - "drifts"
+  - "drifting"

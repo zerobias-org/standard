@@ -1,0 +1,9 @@
+id: 36d14fe7-d462-4c83-adfd-a69c1e39ffb0
+name: "FedRAMP Certification Report"
+description: "A report that is produced by FedRAMP documenting the results of a FedRAMP Certification assessment."
+elementType: definition
+externalId: FRD-FCR
+aliases:
+  - "FedRAMP Certification Report"
+  - "FedRAMP certification report"
+  - "certification report"

@@ -1,0 +1,10 @@
+id: 70e9c4c1-95b5-48db-9039-a2151c691206
+name: "Provider"
+description: "The cloud service provider responsible for a cloud service offering in the context of FedRAMP Certification."
+elementType: definition
+externalId: FRD-PRV
+aliases:
+  - "provider"
+  - "providers"
+  - "cloud service provider"
+  - "cloud service providers"

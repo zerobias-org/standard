@@ -1,0 +1,7 @@
+id: 825057da-37c3-4fdb-9a6b-40ddbb81bdca
+name: "Certification Data"
+description: "The collective information required by FedRAMP for initial and ongoing FedRAMP Certification of a cloud service offering, including the FedRAMP Certification Package."
+elementType: definition
+externalId: FRD-CRD
+aliases:
+  - "certification data"

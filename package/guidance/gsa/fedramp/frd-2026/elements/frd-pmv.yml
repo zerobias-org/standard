@@ -1,0 +1,9 @@
+id: 667b225a-b399-4821-bb7b-b6fd743768f3
+name: "Partially Mitigated Vulnerability"
+description: "A vulnerability whose likelihood or Potential Agency Impact N-rating has been reduced, but whose risk of exploitation remains and which is still detected."
+elementType: definition
+externalId: FRD-PMV
+aliases:
+  - "partially mitigated vulnerability"
+  - "partially mitigated vulnerabilities"
+  - "partially mitigate vulnerabilities"

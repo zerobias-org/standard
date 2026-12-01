@@ -1,0 +1,24 @@
+id: 1e1e3450-9b93-40f5-9709-d19548636038
+name: FedRAMP Definitions
+description: FedRAMP Definitions establish a shared understanding for terms when the plain-language meaning is not
+  precise enough to support consistent use across the FedRAMP Consolidated Rules for 2026. When a defined term
+  appears in a rule, the definition is a critical part of that rule and must be followed precisely, even if the
+  term is commonly used differently elsewhere; when no definition exists, the plain-language meaning is expected.
+code: gsa_fedramp_frd_2026
+externalId: FRD
+url: https://www.fedramp.gov/2026/definitions/
+version: '2026'
+releaseDate: '2026-06-24'
+status: approved
+source: FedRAMP
+standardType: guidance
+elementTypes:
+  - id: bae1b0a8-2a72-4e6d-b5b2-35da69721afa
+    code: definition
+    name: Definition
+    description: A defined term with a precise meaning that applies wherever the term appears in the rules
+mappingTypes:
+  - definition
+tags: []
+aliases:
+  - fedramp_definitions
