@@ -1,0 +1,7 @@
+id: 91522d49-3e20-40c8-89ae-de439dc605e3
+name: "All Necessary Assessors"
+description: "All entities who participate in the FedRAMP assessment of a cloud service offering in the context of a FedRAMP Certification."
+elementType: definition
+externalId: FRD-ANA
+aliases:
+  - "all necessary assessors"

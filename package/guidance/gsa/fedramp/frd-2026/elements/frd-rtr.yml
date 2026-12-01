@@ -1,0 +1,9 @@
+id: d4e82711-8707-4c81-b824-caa402e9e78c
+name: "Routine Recurring Change"
+description: "The type of significant change that regularly and routinely recurs as part of ongoing operations, vulnerability mitigation, or vulnerability remediation."
+elementType: definition
+externalId: FRD-RTR
+aliases:
+  - "routine recurring"
+  - "routine recurring change"
+  - "routine recurring changes"

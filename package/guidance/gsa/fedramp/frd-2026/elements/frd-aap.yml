@@ -1,0 +1,7 @@
+id: 74e660b6-e0c6-41b9-9e98-9ed18a9c7a87
+name: "All Affected Parties"
+description: "All federal entities whose interests are affected directly or are likely to be affected directly in the event of a vulnerability or incident related to federal customer data."
+elementType: definition
+externalId: FRD-AAP
+aliases:
+  - "all affected parties"

@@ -1,0 +1,6 @@
+id: 5f1f6eac-d30d-4778-b35a-c23afcafd1c2
+name: "MAY"
+description: "The rule is truly optional. Parties SHOULD address such rules in their security documentation by explaining their decisions about how they handle such rules."
+elementType: definition
+externalId: FRD-MAY
+aliases: []

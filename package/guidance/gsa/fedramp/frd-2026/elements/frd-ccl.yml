@@ -1,0 +1,8 @@
+id: c70475d8-4eab-4938-bc3e-9d0d94b198e7
+name: "Certification Class"
+description: "The category of assurance a cloud service offering supplies to federal customers under FedRAMP Practices, from minimal (Class A) to significant (Class D)."
+elementType: definition
+externalId: FRD-CCL
+aliases:
+  - "Certification Class"
+  - "Certification Classes"

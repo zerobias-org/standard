@@ -1,0 +1,12 @@
+id: 35e7987c-0de8-4921-9cf7-0c2022ebb739
+name: "Internet-Reachable Vulnerability (IRV)"
+description: "A vulnerability in a machine-based information resource that might be exploited or otherwise triggered by a payload originating from a source on the public internet."
+elementType: definition
+externalId: FRD-IRV
+aliases:
+  - "internet-reachable vulnerability"
+  - "internet-reachable vulnerabilities"
+  - "IRV"
+  - "IRVs"
+  - "NIRV"
+  - "NIRVs"

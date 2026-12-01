@@ -1,0 +1,29 @@
+{
+  "name": "@zerobias-org/standard-gsa-fedramp-frd-2026",
+  "version": "1.0.0",
+  "description": "FedRAMP Definitions (FRD) - FedRAMP Consolidated Rules for 2026",
+  "author": "team@zerobias.com",
+  "license": "ISC",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git@github.com:zerobias-org/standard.git",
+    "directory": "package/guidance/gsa/fedramp/frd-2026/"
+  },
+  "publishConfig": {
+    "registry": "https://pkg.zerobias.org"
+  },
+  "files": [
+    "index.yml",
+    "elements/**",
+    "npm-shrinkwrap.json"
+  ],
+  "zerobias": {
+    "package": "gsa.fedramp.frd-2026.standard",
+    "import-artifact": "standard",
+    "dataloader-version": "1.0.0"
+  },
+  "dependencies": {
+    "@zerobias-org/suite-gsa-fedramp": "*"
+  }
+}

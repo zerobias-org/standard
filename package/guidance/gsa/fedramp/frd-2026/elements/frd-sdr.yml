@@ -1,0 +1,9 @@
+id: 6491b01b-8dd8-4941-a162-871049b047ba
+name: "Security Decision Record (SDR)"
+description: "A persistently maintained, verified, and validated record of the security decisions made by a provider over the lifecycle of a cloud service offering."
+elementType: definition
+externalId: FRD-SDR
+aliases:
+  - "security decision record"
+  - "security decision records"
+  - "SDR"

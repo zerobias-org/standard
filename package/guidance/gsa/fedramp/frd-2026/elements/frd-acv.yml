@@ -1,0 +1,8 @@
+id: 15521856-b594-4970-a231-e485b90c18bf
+name: "Accepted Vulnerability"
+description: "A vulnerability the provider does not intend to fully mitigate or remediate, or that exceeds the maximum overdue period in FedRAMP Vulnerability Detection and Response rules."
+elementType: definition
+externalId: FRD-ACV
+aliases:
+  - "accepted vulnerability"
+  - "accepted vulnerabilities"

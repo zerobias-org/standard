@@ -1,0 +1,8 @@
+id: 2acdb750-f45c-497f-9787-bcfa90f1c6d7
+name: "Machine-Based (Information Resources)"
+description: "Any information technology resource (systems, software, hardware, services, etc.) that relies primarily on computers or other electronic devices to operate."
+elementType: definition
+externalId: FRD-MBI
+aliases:
+  - "machine-based"
+  - "machine based"

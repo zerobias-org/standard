@@ -1,0 +1,8 @@
+id: 968d3e9f-aafc-4912-9b32-bd4795a92962
+name: "Cloud Service Offering"
+description: "A specific, packaged cloud computing product or service supplied by a cloud service provider for use by customers, that is the subject of a FedRAMP Certification."
+elementType: definition
+externalId: FRD-CSO
+aliases:
+  - "cloud service offering"
+  - "cloud service offerings"

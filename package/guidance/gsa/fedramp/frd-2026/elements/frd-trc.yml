@@ -1,0 +1,8 @@
+id: 21badfb4-3ef1-4487-89c2-a9738a705cfa
+name: "Trust Center"
+description: "A secure repository or service used by cloud service providers to store and share FedRAMP Certification Data."
+elementType: definition
+externalId: FRD-TRC
+aliases:
+  - "trust center"
+  - "trust centers"

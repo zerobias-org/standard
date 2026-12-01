@@ -1,0 +1,9 @@
+id: 772eb56d-ebb5-4e15-906f-29b86e1315e6
+name: "Verification"
+description: "Confirmation through objective evidence that specified FedRAMP Practices have been fulfilled for a cloud service offering."
+elementType: definition
+externalId: FRD-VRF
+aliases:
+  - "verification"
+  - "verify"
+  - "verified"

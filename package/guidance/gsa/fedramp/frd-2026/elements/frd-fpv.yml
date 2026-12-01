@@ -1,0 +1,8 @@
+id: 432ddbb3-9eb8-471c-8d00-d4022ef77a96
+name: "False Positive Vulnerability"
+description: "A detected vulnerability that is not actually present in an exploitable state in the information resource"
+elementType: definition
+externalId: FRD-FPV
+aliases:
+  - "false positive vulnerability"
+  - "false positive vulnerabilities"

@@ -1,0 +1,8 @@
+id: 48d4d9c3-78b1-4735-9fc4-ec89db98833f
+name: "Privileged Account"
+description: "An account with elevated privileges enabling administrative functions that may affect confidentiality, integrity, or availability beyond normal users' access."
+elementType: definition
+externalId: FRD-PAC
+aliases:
+  - "privileged account"
+  - "privileged accounts"

@@ -1,0 +1,8 @@
+id: d8d99e10-9ec6-478c-a14c-31608bb8d5af
+name: "Persistent FedRAMP Assessment"
+description: "Follow-on Key Security Indicator assessments, coordinated by the provider with all necessary assessors, to maintain or change a FedRAMP Certification class."
+elementType: definition
+externalId: FRD-PFA
+aliases:
+  - "persistent FedRAMP assessment"
+  - "PFRA"

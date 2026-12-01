@@ -1,0 +1,8 @@
+id: 2371acec-5851-48b8-8b3b-5280c1626c50
+name: "Third-Party Information Resource"
+description: "Any information resource that is not entirely included in the Minimum Assessment Scope for the cloud service offering obtaining FedRAMP Certification."
+elementType: definition
+externalId: FRD-TPR
+aliases:
+  - "third-party information resource"
+  - "third-party information resources"

@@ -1,0 +1,9 @@
+id: 0dab655c-ddd9-46ed-9ba2-af4683af4142
+name: "Fully Mitigated Vulnerability"
+description: "A vulnerability whose likelihood of exploitation or Potential Agency Impact N-rating has been reduced to negligible, though it is still detected."
+elementType: definition
+externalId: FRD-FMV
+aliases:
+  - "fully mitigated vulnerability"
+  - "fully mitigated vulnerabilities"
+  - "fully mitigate vulnerabilities"

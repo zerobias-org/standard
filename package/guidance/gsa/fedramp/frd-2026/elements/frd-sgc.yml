@@ -1,0 +1,8 @@
+id: 2e99c44d-5ab8-4e05-9340-e4e62bcd8ee3
+name: "Significant Change"
+description: "Has the meaning given in NIST SP 800-37 Rev. 2 which is \"a change that is likely to substantively affect the security or privacy posture of a system.\""
+elementType: definition
+externalId: FRD-SGC
+aliases:
+  - "significant change"
+  - "significant changes"

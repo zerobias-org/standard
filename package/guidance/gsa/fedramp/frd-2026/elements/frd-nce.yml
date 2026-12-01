@@ -1,0 +1,8 @@
+id: 6c02c5f8-fb64-4923-a67c-d0d043bc2f01
+name: "Narrow Customer Effect"
+description: "An unwanted customer effect interrupting the service for some users for under 12 hours, or compromising an extremely limited amount and type of federal customer data."
+elementType: definition
+externalId: FRD-NCE
+aliases:
+  - "narrow customer effect"
+  - "narrow customer effects"

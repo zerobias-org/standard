@@ -1,0 +1,8 @@
+id: 46e7c5dd-0705-4939-bb55-13f293e40fbf
+name: "Initial Certification"
+description: "The first FedRAMP Certification of a cloud service offering based on the applicable FedRAMP Practices."
+elementType: definition
+externalId: FRD-INC
+aliases:
+  - "initial certification"
+  - "initial certifications"

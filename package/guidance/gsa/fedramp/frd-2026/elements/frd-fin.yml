@@ -1,0 +1,8 @@
+id: 112bb884-3269-4f7f-981e-a801ecbaaa18
+name: "FedRAMP Independent Assessment"
+description: "An independent verification and validation assessment, performed by a FedRAMP Recognized independent assessment service or FedRAMP following FedRAMP rules."
+elementType: definition
+externalId: FRD-FIN
+aliases:
+  - "FedRAMP independent assessment"
+  - "FedRAMP independent assessments"

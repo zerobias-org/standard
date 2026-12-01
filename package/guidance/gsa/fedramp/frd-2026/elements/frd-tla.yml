@@ -1,0 +1,8 @@
+id: 0b2dcb9f-c48f-43a9-a84b-8dd418a07e40
+name: "Top-Level Administrative Account"
+description: "The most privileged account a customer organization has in a cloud service offering, typically with complete control over resources, users, access, and privileges."
+elementType: definition
+externalId: FRD-TLA
+aliases:
+  - "top-level administrative account"
+  - "top-level administrative accounts"

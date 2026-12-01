@@ -1,0 +1,8 @@
+id: e9a72669-f3b1-4645-a7c6-6a56efd662fe
+name: "FedRAMP Practices"
+description: "The security measures FedRAMP expects in place to show information resources are protected, expressed as 20x Key Security Indicators or Rev5 Controls plus FedRAMP rules."
+elementType: definition
+externalId: FRD-FPR
+aliases:
+  - "FedRAMP Practice"
+  - "FedRAMP Practices"
