@@ -1,6 +1,6 @@
 {
-  "version": "3.0.1",
-  "branch": "build/npmrc-canonical",
+  "version": "3.0.1-uat.0",
+  "branch": "task/repoMaintenance-1_20261216-045152",
   "sourceHash": "2f8abee4adcd8ef6f9beca8c2ff44640ff34587aa5d17385ca26f20b35ae185c",
   "testHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
   "tasks": {
@@ -11,7 +11,8 @@
     "testDirect": "passed",
     "testDocker": "passed",
     "testDataloader": "passed",
-    "buildArtifacts": "passed"
+    "buildArtifacts": "passed",
+    "dataloaderExec": "passed"
   },
   "tests": {
       "unit": { "expected": 0, "ran": 0, "status": "skipped" },
