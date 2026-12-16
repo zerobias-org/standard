@@ -20,7 +20,8 @@
   "zerobias": {
     "package": "nist.sp.800204d.standard",
     "import-artifact": "standard",
-    "dataloader-version": "1.0.0"
+    "dataloader-version": "1.0.0",
+    "documentation": "README.md"
   },
   "dependencies": {
     "@zerobias-org/suite-nist-sp": "*"
