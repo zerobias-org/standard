@@ -20,7 +20,8 @@
   "zerobias": {
     "package": "nist.fips.1402.standard",
     "import-artifact": "standard",
-    "dataloader-version": "1.0.0"
+    "dataloader-version": "1.0.0",
+    "documentation": "README.md"
   },
   "dependencies": {
     "@zerobias-org/suite-nist-fips": "*"
