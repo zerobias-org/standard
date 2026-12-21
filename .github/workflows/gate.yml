@@ -1,0 +1,21 @@
+name: Gate
+
+# Runs zbb gate in CI (zerobias-org/devops zbb-gate-reusable.yml): on pull requests,
+# gates every changed package whose gate-stamp.json is stale and pushes the refreshed
+# stamp back to the PR branch.
+on:
+  pull_request:
+    paths: ['package/**', '.github/workflows/gate.yml']
+
+permissions:
+  contents: write
+  actions: write
+  id-token: write
+  pull-requests: read
+
+jobs:
+  gate:
+    uses: zerobias-org/devops/.github/workflows/zbb-gate-reusable.yml@main
+    with:
+      publish-input: standard
+    secrets: inherit
